@@ -2,7 +2,7 @@
 
 ## Project
 
-pecker-api is the TypeScript service of the pecker project and the TypeScript pilot repository for nest V1 (the Pi configuration in `davidkutt/pecker-nest`). For now it is a toolchain skeleton: one pure utility module (`src/slug.ts`) with tests, so agents and quality gates have real code to work on. The HTTP layer is not chosen yet.
+pecker-api is the TypeScript service of the pecker project and the TypeScript pilot repository for weaver V1 (the Pi configuration in `davidkutt/weaver-coding-agent`). For now it is a toolchain skeleton: one pure utility module (`src/slug.ts`) with tests, so agents and quality gates have real code to work on. The HTTP layer is not chosen yet.
 
 ## Commands
 

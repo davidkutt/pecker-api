@@ -2,7 +2,7 @@
   "name": "pecker-api",
   "version": "0.1.0",
   "private": true,
-  "description": "TypeScript service of the pecker project; nest V1 pilot repository",
+  "description": "TypeScript service of the pecker project; weaver V1 pilot repository",
   "type": "module",
   "packageManager": "pnpm@10.34.9",
   "engines": {
